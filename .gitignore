@@ -1,0 +1,32 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Wrangler
+.wrangler/
+dist/
+.dev.vars
+.dev.vars.*
+
+# Credentials — never commit
+.oci/
+*.pem
+*.key
+*.ppk
+oci_config
+config
+id_rsa*
+id_ed25519*
+oci_sniper
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
